@@ -12,7 +12,7 @@ string reverse(string s) {
     return s;
 }
 int main() {
-    string s="MANNU";
+    string s="HARSHIT";
     cout<<reverse(s);
     return 0;
 }
