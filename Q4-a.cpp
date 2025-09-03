@@ -10,8 +10,8 @@ string concat(string s1,string s2) {
     return ans;
 }
 int main() {
-    string s1="Mehardeep";
-    string s2="Singh";
+    string s1="Harshit";
+    string s2="Jain";
     cout<<concat(s1,s2);
     return 0;
 }
